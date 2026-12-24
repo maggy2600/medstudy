@@ -22,6 +22,8 @@ Es educativa: no sustituye el juicio clínico ni los protocolos locales. No guar
 ## Estado
 **Terminado (fase 1):** inicio, biblioteca con buscador, favoritos, notas, tarjetas con repetición espaciada, preguntas, examen mixto, casos, retos, progreso con meta diaria, validación de contenido, respaldo y uso sin internet.
 
-**Pendiente:** emergencias y Modo Guardia (fase 2), medicina general y calculadoras (fase 3), resto de pediatría (fase 4), respuesta corta, análisis de cada distractor.
+**Terminado (fase 2, primera parte):** Modo Guardia con 10 fichas de emergencias.
+
+**Pendiente:** lecciones completas de esas 10 emergencias, medicina general y calculadoras (fase 3), resto de pediatría (fase 4), respuesta corta, análisis de cada distractor.
 
 **Limitaciones:** el progreso no se sincroniza solo entre aparatos (se usa el respaldo). El tutor de IA no está incluido.
