@@ -107,3 +107,5 @@ input[type=file]{width:100%;font-size:16px}input[type=file]::file-selector-butto
 @media(min-width:900px){.ix{flex-wrap:wrap;overflow:visible}}
 
 .badge.soft{color:var(--dim,#6b5f80);font-weight:600}.cotb{display:flex;flex-direction:column;align-items:flex-start;gap:2px;width:100%;text-align:left;background:#E0F7F4;border:0;border-radius:16px;padding:12px 16px;margin:12px 0}.cotb span{font-size:14px;font-weight:500}.cot{list-style:none;padding:0;margin:0 0 16px}.cot li{background:#E0F7F4;border-radius:12px;padding:10px 14px;margin:6px 0;display:flex;flex-direction:column;gap:2px}.cot b{font-weight:700}.cot span{font-size:14px}.cot.cc li{background:#F3EDFF}.cot.cp li{background:#FFE3EA}
+
+#nf,#nr{display:grid;gap:10px}#nf input,#nr input{font:inherit;width:100%;box-sizing:border-box;padding:13px 16px;border:2px solid var(--lila);border-radius:16px;background:#fff;color:var(--ink)}
