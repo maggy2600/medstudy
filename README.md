@@ -20,10 +20,7 @@ Es educativa: no sustituye el juicio clínico ni los protocolos locales. No guar
 3. Ábrela desde el icono una vez con internet. En Progreso debe decir «Lista para usar sin internet».
 
 ## Estado
-**Terminado (fase 1):** inicio, biblioteca con buscador, favoritos, notas, tarjetas con repetición espaciada, preguntas, examen mixto, casos, retos, progreso con meta diaria, validación de contenido, respaldo y uso sin internet.
+31 temas completos (emergencias, medicina general y pediatría), Modo Guardia, calculadoras, tarjetas, preguntas, casos, progreso y uso sin internet.
 
-**Terminado (fase 2):** Modo Guardia con 10 fichas, y 12 lecciones completas de emergencias con dibujos, preguntas, tarjetas y casos.
-
-**Pendiente:** medicina general y calculadoras (fase 3), resto de pediatría (fase 4), respuesta corta, análisis de cada distractor.
-
-**Limitaciones:** el progreso no se sincroniza solo entre aparatos (se usa el respaldo). El tutor de IA no está incluido.
+## Cuenta
+Con sesión iniciada (Progreso → Mi cuenta), el progreso, los favoritos y las notas se sincronizan entre aparatos. Cada cuenta solo puede leer y cambiar lo suyo. Sin sesión, todo queda en el aparato. La clave que aparece en `app.js` es la pública de Supabase.
